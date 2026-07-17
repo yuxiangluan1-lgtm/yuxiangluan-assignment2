@@ -1,0 +1,63 @@
+{
+  "MOC": {
+    "start": "2004-04-02",
+    "end": "2023-02-11",
+    "n": 13779,
+    "dt_days": 0.5,
+    "missing": 0,
+    "mean_sv": 17.04153633253749,
+    "std_sv": 4.3541278647764425
+  },
+  "TRANS_UMO": {
+    "start": "2004-04-02",
+    "end": "2023-02-11",
+    "n": 13779,
+    "dt_days": 0.5,
+    "missing": 0,
+    "mean_sv": -18.416399042629,
+    "std_sv": 3.438474089451574
+  },
+  "sampling_days": 0.5,
+  "part1_correlation": 0.7723492755862734,
+  "part1_regression_slope": 0.48782490949195895,
+  "part1_regression_intercept_sv": -11.874560043664019,
+  "part1_mean_offset_this_minus_published_sv": 5.006179778143482,
+  "part1_std_this_sv": 5.443967539246517,
+  "part1_std_published_sv": 3.438474089451574,
+  "depth_sensitivity": {
+    "700": {
+      "mean_sv": -16.343659249897826,
+      "corr_with_TRANS_UMO": 0.8000779105637029
+    },
+    "1000": {
+      "mean_sv": -14.06579859291572,
+      "corr_with_TRANS_UMO": 0.7823483640657404
+    },
+    "1100": {
+      "mean_sv": -13.410219264485518,
+      "corr_with_TRANS_UMO": 0.7723492755862734
+    }
+  },
+  "MOC_trend": {
+    "slope_sv_per_year": -0.08407002888073441,
+    "se_eff": 0.05272059544166424,
+    "sigma_from_zero": -1.5946335237005917,
+    "p_eff": 0.11424680480311838,
+    "n_eff": 93.39178540944596,
+    "decorrelation_years": 0.11740439043777756
+  },
+  "TRANS_UMO_trend": {
+    "slope_sv_per_year": -0.14671693490627227,
+    "se_eff": 0.048064558854771296,
+    "sigma_from_zero": -3.0524972745424024,
+    "p_eff": 0.0032703968182915006,
+    "n_eff": 67.9083097862169,
+    "decorrelation_years": 0.30715683021393253
+  },
+  "cross_correlation": {
+    "peak_lag_months": 0,
+    "peak_r": 0.3821210098796016,
+    "peak_r2": 0.1460164661914066,
+    "approx_effective_samples_moc": 82.05083266992203
+  }
+}
